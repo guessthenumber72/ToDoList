@@ -1,0 +1,61 @@
+body {
+    background-color: rgb(243, 154, 144);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1 {
+    font-family: 'Times New Roman'
+}
+
+div {
+    padding: 20px 10px;
+    text-align: center;
+    background-color: rgb(246, 196, 191);
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 3px;
+    width: 500px;
+    height: 500px;
+}
+
+p {
+    background-color: rgb(243, 154, 144);
+    border: 1px solid rgb(195, 109, 100);
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 15px;
+    background-color: rgb(243, 154, 144);
+    padding: 0;
+    border: 1px solid black;
+    font-family: 'Times New Roman';
+    border-radius: 3px;
+
+}
+
+input {
+    background-color: rgb(243, 154, 144);
+    font-family: 'Times New Roman';
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+
+
+button {
+    background-color: rgb(243, 154, 144);
+    font-family: 'Times New Roman';
+    border: 1px solid black;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
